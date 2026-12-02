@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-02T08:01:16.895541+00:00",
+  "updatedAt": "2026-12-02T09:06:49.646391+00:00",
   "wirtschaft": [
+    {
+      "title": "Firmenkauf aus Ärger: Berkshire Hathaway ist Warren Buffetts größte Fehlinvestition",
+      "link": "https://www.n-tv.de/wirtschaft/Berkshire-Hathaway-ist-Warren-Buffetts-groesste-Fehlinvestition-article25747088.html",
+      "summary": "Seit 60 Jahren steht Investorenlegende Warren Buffett an der Spitze von Berkshire Hathaway. Natürlich unterlaufen ihm in einer solch langen Zeit auch größere und kleinere Fehlentscheidungen. Seine teu…",
+      "source": "n-tv",
+      "pubDate": "2026-12-02T08:45:00+00:00"
+    },
+    {
+      "title": "Gefahr für Aufschwung: Massiver Materialmangel wird für Elektroindustrie zum Problem",
+      "link": "https://www.n-tv.de/wirtschaft/Massiver-Materialmangel-wird-fuer-Elektroindustrie-zum-Problem-id31601194.html",
+      "summary": "Die deutsche Elektroindustrie könnte maßgeblich zu einer konjunkturellen Erholung in Deutschland beitragen. Gäbe es da nicht die Materialengpässe, die jedes zweite Unternehmen betreffen.",
+      "source": "n-tv",
+      "pubDate": "2026-12-02T08:41:08+00:00"
+    },
     {
       "title": "Kongressmitglieder grillen Huang: Nvidia-Chef ließ Handy und Computer bei seiner Geliebten",
       "link": "https://www.n-tv.de/wirtschaft/Nvidia-Chef-liess-Handy-und-Computer-bei-seiner-Geliebten-id31600873.html",
@@ -56,20 +70,6 @@
       "summary": "Nach seinem kurzzeitigen Rücktritt muss sich Jensen Huang Fragen zu einer früheren Beziehung und möglichen Verbindungen nach Peking stellen. Vor US-Abgeordneten verteidigt sich der Nvidia-Chef.",
       "source": "n-tv",
       "pubDate": "2026-12-01T16:00:32+00:00"
-    },
-    {
-      "title": "Milliardengewinn in Nigeria: Reichstem Afrikaner gelingt mit Mega-Raffinerie Börsenerfolg",
-      "link": "https://www.n-tv.de/wirtschaft/Reichstem-Afrikaner-gelingt-mit-Mega-Raffinerie-Boersenerfolg-id31599312.html",
-      "summary": "Die Dangote-Raffinerie in der nigerianischen Metropole Lagos ist eine der größten der Welt. Inhaber und Milliardär Aliko Dangote bringt seine Anlage nun an die Börse. Millionen Anleger haben bereits z…",
-      "source": "n-tv",
-      "pubDate": "2026-12-01T15:56:35+00:00"
-    },
-    {
-      "title": "Dow Jones im Chart-Check: 2027: Welchen Einfluss hat die Saisonalität?",
-      "link": "https://www.n-tv.de/wirtschaft/boerse/2027-Welchen-Einfluss-hat-die-Saisonalitaet-id30347915.html",
-      "summary": "Im Podcast HSBC Daily Trading analysiert Jörg Scherer, Leiter technische Analyse bei der HSBC wöchentlich neue Themen am Finanzmarkt: In der aktuellen Folge geht es um den Dow Jones und den S&amp;P 50…",
-      "source": "n-tv",
-      "pubDate": "2026-12-01T14:30:00+00:00"
     }
   ],
   "politik": [
@@ -146,11 +146,95 @@
   ],
   "it": [
     {
+      "title": "Nach jahrelanger Wartezeit: Sparkasse erlaubt erstmals Zahlungen mit Google Pay",
+      "link": "https://www.golem.de/news/nach-jahrelanger-wartezeit-sparkasse-erlaubt-erstmals-zahlungen-mit-google-pay-2612-215896.html",
+      "summary": "Nach vielen Jahren Wartezeit können Sparkassen-Kunden erstmals Google Pay nutzen. So können sie per Smartphone oder Smartwatch bezahlen. ( Google Pay , Smartphone )",
+      "source": "golem",
+      "pubDate": "2026-12-02T09:04:01+00:00"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
+      "link": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11533396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning.",
+      "source": "heise",
+      "pubDate": "2026-12-02T09:00:00+00:00"
+    },
+    {
+      "title": "KI gewinnt: OpenAI knackt britischen Cyber-Härtetest in fünf Stunden",
+      "link": "https://www.golem.de/news/ki-gewinnt-openai-knackt-britischen-cyber-haertetest-in-fuenf-stunden-2612-215892.html",
+      "summary": "Ein OpenAI-Modell löste eine besonders schwere Cyber-Aufgabe überraschend schnell und erhöht den Druck auf die britische IT-Sicherheit. ( Security , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-02T08:55:02+00:00"
+    },
+    {
+      "title": "KI: Amazons Ergo kann auf eigener Infrastruktur betrieben werden",
+      "link": "https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html",
+      "summary": "Amazon stellt sein erstes eigenes Open-Weights-Modell vor. Ergo soll vor allem Programmier- und Agentenaufgaben schnell und günstig erledigen. ( Amazon , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-02T08:44:02+00:00"
+    },
+    {
+      "title": "Kritische Codeschmuggel-Lücke in WordPress-Plugin WP Rocket wird attackiert",
+      "link": "https://www.heise.de/news/Kritische-Codeschmuggel-Luecke-in-WordPress-Plugin-WP-Rocket-wird-attackiert-11545323.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Das Plugin WP Rocket für WordPress hat ein kritisches Leck, durch das Angreifer beliebigen Code einschleusen und ausführen.",
+      "source": "heise",
+      "pubDate": "2026-12-02T08:43:00+00:00"
+    },
+    {
+      "title": "Umbau: Google will Suche zum persönlichen Wissensagenten umbauen",
+      "link": "https://www.golem.de/news/umbau-google-will-suche-zum-persoenlichen-wissensagenten-umbauen-2612-215891.html",
+      "summary": "Die Google-Suche soll nicht mehr nur finden, sondern auch handeln - und die Menschen dabei so gut kennen wie kaum ein anderes Produkt. ( Google , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-02T08:37:02+00:00"
+    },
+    {
+      "title": "Macher von Spec-Ops The Line: Berliner Spielestudio Yager meldet Insolvenz an",
+      "link": "https://www.golem.de/news/macher-von-spec-ops-the-line-berliner-spielestudio-yager-meldet-insolvenz-an-2612-215893.html",
+      "summary": "Mit Spec-Ops: The Line ist Yager weltberühmt geworden. Danach sind mit Dreadnought und The Cycle aber nur noch Flops auf den Markt gekommen. ( Spiele , Server )",
+      "source": "golem",
+      "pubDate": "2026-12-02T08:30:02+00:00"
+    },
+    {
+      "title": "Mercedes-Benz unterstützt ab 2027 Metas KI-Brillen",
+      "link": "https://www.heise.de/news/Mercedes-Benz-unterstuetzt-ab-2027-Metas-KI-Brillen-11545391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Mercedes-Benz kooperiert mit Meta und vernetzt dessen KI-Brillen mit seinen Fahrzeugen. Die Integration beschränkt sich vorerst auf Audiofunktionen.",
+      "source": "heise",
+      "pubDate": "2026-12-02T08:13:00+00:00"
+    },
+    {
+      "title": "LLM-Architektur im Trend: Inkling 2 Mini nutzt Looped Transformer",
+      "link": "https://www.heise.de/hintergrund/LLM-Architektur-im-Trend-Inkling-2-Mini-nutzt-Looped-Transformer-11542814.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Modelle mit einem Looped Transformer durchlaufen dieselben Transformer-Schichten mehrfach und verwenden dabei die Parameter wieder.",
+      "source": "heise",
+      "pubDate": "2026-12-02T08:08:00+00:00"
+    },
+    {
+      "title": "Spritpreise: Deckel kommt, Preise werden steigen",
+      "link": "https://www.heise.de/news/Spritpreise-Deckel-kommt-Preise-werden-steigen-11545285.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Die Eckdaten stehen, der Spritpreisdeckel kommt. Doch obwohl strittige Punkte in der Regierung ausgeräumt seien, gibt es weiter Kritik.",
+      "source": "heise",
+      "pubDate": "2026-12-02T08:05:00+00:00"
+    },
+    {
       "title": "heise+ | Aldi Toylino: Drei Retro-Konsolen für unter 10 Euro im Test",
       "link": "https://www.heise.de/tests/Aldi-Toylino-Drei-Retro-Konsolen-fuer-unter-10-Euro-im-Test-11544731.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "summary": "Aldi lockt Retro-Fans mit Mini-Spielkonsolen zum Spottpreis. Wir testen, ob tatsächlich Spielspaß in den Geräten für sieben bis neun Euro steckt.",
       "source": "heise",
       "pubDate": "2026-12-02T08:00:00+00:00"
+    },
+    {
+      "title": "Cyberangriffe auf Kanadas Regierung: Portal für Waffenexporte betroffen",
+      "link": "https://www.heise.de/news/Cyberangriffe-auf-Kanadas-Regierung-Portal-fuer-Waffenexporte-betroffen-11545275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Eine Reihe von Cyberangriffen hat in Kanada auch ein Portal für Exportkontrollen getroffen. Das hält sensible Informationen über Waffen vor.",
+      "source": "heise",
+      "pubDate": "2026-12-02T07:59:00+00:00"
+    },
+    {
+      "title": "Schwimmendes Rechenzentrum: Samsung Heavy erwartet Auftrag für 100-MW-Anlage",
+      "link": "https://www.heise.de/news/Schwimmendes-Rechenzentrum-Samsung-Heavy-erwartet-Auftrag-fuer-100-MW-Anlage-11545301.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Ein großes schwimmendes Rechenzentrum soll in den USA angesiedelt werden. Dazu sind aber noch einige Hindernisse aus dem Weg zu räumen.",
+      "source": "heise",
+      "pubDate": "2026-12-02T07:57:00+00:00"
     },
     {
       "title": "Whatsapp warnt: Malware-Attacken auf iPhones beobachtet",
@@ -181,46 +265,11 @@
       "pubDate": "2026-12-02T07:12:01+00:00"
     },
     {
-      "title": "DDD an seinen eigenen Ansprüchen gemessen: Warum die Kernbegriffe durchfallen",
-      "link": "https://www.heise.de/blog/DDD-an-seinen-eigenen-Anspruechen-gemessen-Warum-die-Kernbegriffe-durchfallen-11541960.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Domain-driven Design verlangt, die Sprache der Menschen zu sprechen, die eine Software nutzen. Ausgerechnet seine bekanntesten Begriffe halten dem nicht stand.",
-      "source": "heise",
-      "pubDate": "2026-12-02T07:03:00+00:00"
-    },
-    {
       "title": "Mediathek: James-Bond-Filme zwei Monate lang kostenlos und werbefrei beim ZDF verfügbar",
       "link": "https://www.golem.de/news/mediathek-james-bond-filme-zwei-monate-lang-kostenlos-und-werbefrei-beim-zdf-verfuegbar-2612-215889.html",
       "summary": "Das ZDF zeigt die komplette James-Bond-Filmreihe kostenlos und ohne Werbung. Mit dabei ist ein inoffizieller Bond-Film. ( James Bond , Streaming )",
       "source": "golem",
       "pubDate": "2026-12-02T07:01:02+00:00"
-    },
-    {
-      "title": "heise-Angebot: betterCode() Agentic AI Summit: Jetzt noch Vortrag für München einreichen",
-      "link": "https://www.heise.de/news/betterCode-Agentic-AI-Summit-Jetzt-noch-Vortrag-fuer-Muenchen-einreichen-11540053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Am 1. und 2. Juni 2027 findet der betterCode() Agentic AI Summit in München statt. Noch bis Ende Dezember 2026 läuft der Call for Proposals.",
-      "source": "heise",
-      "pubDate": "2026-12-02T07:00:00+00:00"
-    },
-    {
-      "title": "US-Flugchaos: L3Harris und HPE schieben sich Schuld für Startverbot zu",
-      "link": "https://www.heise.de/news/US-Flugchaos-L3Harris-und-HPE-schieben-sich-Schuld-fuer-Startverbot-zu-11545259.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "L3Harris macht einen Softwarefehler in einem Router für den US-Flugausfall verantwortlich. Der Hersteller widerspricht und sieht eine Fehlkonfiguration.",
-      "source": "heise",
-      "pubDate": "2026-12-02T06:46:00+00:00"
-    },
-    {
-      "title": "„Volksverpetzer“ und „Zeit“-Tool: Grimme zeichnet Online-Projekte aus",
-      "link": "https://www.heise.de/news/Fake-News-und-NS-Recherche-Wer-die-Grimme-Online-Preise-bekommt-11545279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Haltung im Netz und kreativer Kampf gegen Fake News: Das Grimme-Institut hat wieder seine begehrten Online-Preise vergeben.",
-      "source": "heise",
-      "pubDate": "2026-12-02T06:44:00+00:00"
-    },
-    {
-      "title": "heise+ | Code-Assistenten mit Frontier-Modellen und lokalen LLMs",
-      "link": "https://www.heise.de/hintergrund/Code-Assistenten-mit-Frontier-Modellen-und-lokalen-LLMs-11542392.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "summary": "Heute übernehmen Agenten ganze Tickets: Sie lesen den Code, ändern mehrere Dateien, starten den Build, lesen die Fehlermeldung und versuchen es erneut.",
-      "source": "heise",
-      "pubDate": "2026-12-02T06:30:00+00:00"
     },
     {
       "title": "Anzeige: Security Incidents: Im Ernstfall richtig reagieren",
@@ -230,60 +279,11 @@
       "pubDate": "2026-12-02T06:15:01+00:00"
     },
     {
-      "title": "heise+ | Warum IT-Projekte ihr Ziel verfehlen – und wie man das vermeidet",
-      "link": "https://www.heise.de/hintergrund/Warum-IT-Projekte-ihr-Ziel-verfehlen-und-wie-man-das-vermeidet-11529402.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "summary": "Große IT-Umstellungen stehen unter Zeit- und Kostendruck, der Erfolg bleibt oft unsicher. Entscheidend sind fünf Bausteine – und wie sie ineinandergreifen.",
-      "source": "heise",
-      "pubDate": "2026-12-02T06:00:00+00:00"
-    },
-    {
-      "title": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
-      "link": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Abschied von Investor-Ikone + Jensen Huang mit US-Nationalstolz + Exportkontrolle chinesischer Roboter + Verunsicherung bei ePA-Einträgen + Bit-Rauschen",
-      "source": "heise",
-      "pubDate": "2026-12-02T05:15:00+00:00"
-    },
-    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "source": "ars technica",
       "pubDate": "2026-12-01T19:17:08+00:00"
-    },
-    {
-      "title": "Verteidigung: Industrie will selbst Drohnenabwehr übernehmen",
-      "link": "https://www.golem.de/news/verteidigung-industrie-will-selbst-drohnenabwehr-uebernehmen-2612-215882.html",
-      "summary": "Die deutsche Industrie signalisiert Bereitschaft, die Abwehr von Drohnen teilweise selbst zu übernehmen. ( Industrieanlage , Politik )",
-      "source": "golem",
-      "pubDate": "2026-12-01T18:01:02+00:00"
-    },
-    {
-      "title": "EU-Telekommunikationsministerrat: EU-Staaten begrenzen Frequenzanteil für SpaceX und AST Spacemobile",
-      "link": "https://www.golem.de/news/eu-telekommunikationsministerrat-eu-staaten-begrenzen-frequenzanteil-fuer-spacex-und-ast-spacemobile-2612-215880.html",
-      "summary": "Bei ihrer Tagung in Brüssel haben die EU-Telco-Minister ihre Position zur Neuvergabe der 2-GHz-Satellitenfrequenzen festgelegt: Trotz massivem Druck aus den USA wegen SpaceX. ( Satelliten , Rechenzent…",
-      "source": "golem",
-      "pubDate": "2026-12-01T17:46:02+00:00"
-    },
-    {
-      "title": "Anzeige: Vibe Coding: Eigene Apps mit KI statt Programmiercode",
-      "link": "https://www.golem.de/news/anzeige-vibe-coding-eigene-apps-mit-ki-statt-programmiercode-2612-215877.html",
-      "summary": "Mit Vibe Coding lassen sich Anwendungen ohne Programmierkenntnisse entwickeln. Ein Online-Workshop vermittelt den praktischen Einsatz von ChatGPT zur Softwareentwicklung. ( Golem Karrierewelt , Progra…",
-      "source": "golem",
-      "pubDate": "2026-12-01T17:45:02+00:00"
-    },
-    {
-      "title": "HPE Discover Barcelona: HPE erweitert Private Cloud AI mit Nvidia-B300-GPUs",
-      "link": "https://www.golem.de/news/hpe-discover-barcelona-hpe-erweitert-private-cloud-ai-mit-nvidia-b300-gpus-2612-215876.html",
-      "summary": "Zum Start der HPE Discover baut Hewlett Packard Enterprise seine On-Premises-KI-Infrastruktur mit Nvidia weiter aus. Wir berichten, was bisher bekannt ist. ( HPE , Prozessor )",
-      "source": "golem",
-      "pubDate": "2026-12-01T17:02:01+00:00"
-    },
-    {
-      "title": "Schwimmendes Raketenmagazin: Rheinmetall präsentiert Arsenal-Schiff MEC 80",
-      "link": "https://www.golem.de/news/schwimmendes-raketenmagazin-rheinmetall-praesentiert-arsenal-schiff-mec-80-2612-215875.html",
-      "summary": "Rheinmetall hat das halbautonome Arsenal-Schiff MEC 80 vorgestellt. Das 80 Meter lange Schiff soll Fregatten mehr Feuerkraft zur Verfügung stellen. ( Schifffahrt , Politik )",
-      "source": "golem",
-      "pubDate": "2026-12-01T16:27:02+00:00"
     }
   ]
 }
