@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-05T08:01:01.965547+00:00",
+  "updatedAt": "2026-12-05T09:04:39.641543+00:00",
   "wirtschaft": [
+    {
+      "title": "\"Tektonische\" Machtverschiebung: Chip-Riese TSMC investiert 100 Milliarden Dollar in USA",
+      "link": "https://www.n-tv.de/wirtschaft/Chip-Riese-TSMC-investiert-100-Milliarden-Dollar-in-USA-id31613121.html",
+      "summary": "Die USA wollen ihre Abhängigkeit von ausländischen Chips reduzieren. Bei einer Werkserweiterung des weltgrößten Chip-Auftragsfertigers kommt US-Präsident Donald Trump regelrecht ins Schwärmen, lobt si…",
+      "source": "n-tv",
+      "pubDate": "2026-12-05T08:45:42+00:00"
+    },
+    {
+      "title": "Teuer, laut und unbeliebt: Überfluten KI-Rechenzentren bald auch Deutschland?",
+      "link": "https://www.n-tv.de/wirtschaft/Ueberfluten-KI-Rechenzentren-bald-auch-Deutschland-id31602165.html",
+      "summary": "Immer wieder hört man Politiker sagen, Deutschland müsse bei der KI aufholen. Konkret bedeutet das auch: Es müssen Rechenzentren gebaut werden. In den USA, wo der Ausbau bereits weit fortgeschritten i…",
+      "source": "n-tv",
+      "pubDate": "2026-12-05T08:23:31+00:00"
+    },
     {
       "title": "Wochenvorschau: Termine bis 13. Dezember 2026",
       "link": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-13-Dezember-2026-id31586044.html",
@@ -56,20 +70,6 @@
       "summary": "Der Energiekrise zum Trotz: Die Weltwirtschaft hat sich laut OECD als widerstandsfähig erwiesen, zudem treibt der KI-Boom die Konjunktur an. Die Prognose für die globale Wirtschaft hebt die Organisati…",
       "source": "n-tv",
       "pubDate": "2026-12-04T13:17:42+00:00"
-    },
-    {
-      "title": "Markt schrumpft deutlich: Billigairlines halten Ticket-Preise trotz hoher Kerosinkosten stabil",
-      "link": "https://www.n-tv.de/wirtschaft/Billigairlines-halten-Ticket-Preise-trotz-hoher-Kerosinkosten-stabil-id31609587.html",
-      "summary": "Für knapp 15 Euro von Memmingen nach London fliegen: Das ist deutlich günstiger als eine Zugfahrt zum Hauptbahnhof München. Zwar steigen die Treibstoffkosten kräftig, nicht aber die Preise von Billigf…",
-      "source": "n-tv",
-      "pubDate": "2026-12-04T12:27:57+00:00"
-    },
-    {
-      "title": "Einigung auf neues Baurecht: Wohnungsbau soll bundesweit Vorrang vor Naturschutz haben",
-      "link": "https://www.n-tv.de/wirtschaft/Wohnungsbau-soll-bundesweit-Vorrang-vor-Naturschutz-haben-id31610138.html",
-      "summary": "Zu lange Verfahren, zu hohe Baukosten: Die Bundesregierung will dem Wohnungsbau mit einer Reform des Baugesetzes neuen Schwung verleihen. Dafür räumt sie bisherige Hürden aus dem Weg - auch im Umgang …",
-      "source": "n-tv",
-      "pubDate": "2026-12-04T11:20:09+00:00"
     }
   ],
   "politik": [
@@ -146,6 +146,13 @@
   ],
   "it": [
     {
+      "title": "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht",
+      "link": "https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html",
+      "summary": "Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms ( Kubernete…",
+      "source": "golem",
+      "pubDate": "2026-12-05T09:00:02+00:00"
+    },
+    {
       "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
       "link": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
@@ -153,16 +160,16 @@
       "pubDate": "2026-12-05T07:17:00+00:00"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "link": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "link": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "source": "heise",
       "pubDate": "2026-12-05T07:00:00+00:00"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "link": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "link": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "source": "heise",
       "pubDate": "2026-12-05T07:00:00+00:00"
     },
@@ -174,9 +181,9 @@
       "pubDate": "2026-12-05T06:31:01+00:00"
     },
     {
-      "title": "Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen",
+      "title": "Zu dunkel, zu pixelig, zu unbequem: Technik zum Abgewöhnen",
       "link": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html",
-      "summary": "Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer ( Technik/Hardware , Blu-ray )",
+      "summary": "Sechs Batterien für vier Stunden Zocken, eine Maus, die zum Laden auf den Rücken muss: acht technische Zumutungen. Von Andrea Maurer ( Technik/Hardware , Blu-ray )",
       "source": "golem",
       "pubDate": "2026-12-05T06:30:02+00:00"
     },
@@ -272,18 +279,11 @@
       "pubDate": "2026-12-04T16:01:00+00:00"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "link": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "summary": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "link": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "source": "heise",
       "pubDate": "2026-12-04T16:00:00+00:00"
-    },
-    {
-      "title": "Nvidia-Skandal: Trump gibt Huang nur noch bedingt Rückendeckung",
-      "link": "https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html",
-      "summary": "Der US-Präsident knüpft seine Unterstützung für Jensen Huang an den Ausgang neuer Prüfungen zu Nvidia und Exportkontrollen. ( Jensen Huang , Nvidia )",
-      "source": "golem",
-      "pubDate": "2026-12-04T15:54:02+00:00"
     }
   ]
 }
