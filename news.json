@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:08:45.426454+00:00",
+  "updatedAt": "2026-12-10T06:21:38.318954+00:00",
   "wirtschaft": [
     {
       "title": "Brisanter Quartalsbericht ist da: Nvidia-Chef Huang bekommt nur noch einen Dollar Gehalt",
@@ -74,6 +74,20 @@
   ],
   "politik": [
     {
+      "title": "Seltene Vollstreckung: China richtet Ex-Beamten wegen Bestechung hin",
+      "link": "https://www.n-tv.de/politik/China-richtet-Ex-Beamten-wegen-Bestechung-hin-id31629941.html",
+      "summary": "Yang Youlin soll über Jahrzehnte mehr als 300 Millionen Euro an Bestechungsgeld angenommen haben. Im Juli verurteilt ihn ein Gericht zum Tode. In China werden Todesurteile gegen korrupte Ex-Beamte oft…",
+      "source": "n-tv",
+      "pubDate": "2026-12-10T06:08:21+00:00"
+    },
+    {
+      "title": "Handshakes, Fotos, Abstimmungen: Bericht: Ministerpräsidenten erschweren Siegmund die große Bühne",
+      "link": "https://www.n-tv.de/politik/Bericht-Ministerpraesidenten-erschweren-Siegmund-die-grosse-Buehne-id31629960.html",
+      "summary": "Ulrich Siegmund reist erstmals als Ministerpräsident nach Berlin. Seine Amtskollegen fürchten, dass der AfD-Politiker das Treffen zur Inszenierung nutzt und verändern einem Bericht zufolge deshalb off…",
+      "source": "n-tv",
+      "pubDate": "2026-12-10T05:53:42+00:00"
+    },
+    {
       "title": "Widerspruchsregelung kommt 2030: Für Patientenschützer ist Organspende-Beschluss \"Pseudosieg\"",
       "link": "https://www.n-tv.de/politik/Fuer-Patientenschuetzer-ist-Organspende-Beschluss-Pseudosieg-id31629838.html",
       "summary": "Der Bundestag hat die Organspende-Regeln entscheidend geändert. Die Ärzte begrüßen die Widerspruchsregel, doch Patientenschützer Brysch sieht die Patientenrechte verletzt. Mehr Transplantationen erwar…",
@@ -128,23 +142,37 @@
       "summary": "",
       "source": "n-tv",
       "pubDate": "2026-12-09T21:00:00+00:00"
-    },
-    {
-      "title": "Bundeswehr könnte profitieren: Frankreich plant ballistische Rakete mit 2500 Kilometern Reichweite",
-      "link": "https://www.n-tv.de/politik/Frankreich-plant-ballistische-Rakete-mit-2500-Kilometern-Reichweite-id31629173.html",
-      "summary": "Europa will militärisch unabhängiger von den USA werden. Frankreich stößt dafür die Entwicklung einer konventionellen ballistischen Rakete mit großer Reichweite und hoher Treffgenauigkeit an. Beauftra…",
-      "source": "n-tv",
-      "pubDate": "2026-12-09T19:38:52+00:00"
-    },
-    {
-      "title": "Große Ost-West-Unterschiede: Mehrheit sieht in AfD-Regierung Gefahr für die Demokratie",
-      "link": "https://www.n-tv.de/politik/Mehrheit-sieht-in-AfD-Regierung-Gefahr-fuer-die-Demokratie-id31629273.html",
-      "summary": "Die AfD hat es an die Macht geschafft. In Sachsen-Anhalt stellt die Partei den Ministerpräsidenten und die komplette Landesregierung. Die Mehrheit der Deutschen sieht darin eine Gefahr für die Demokra…",
-      "source": "n-tv",
-      "pubDate": "2026-12-09T19:21:46+00:00"
     }
   ],
   "it": [
+    {
+      "title": "Anzeige: Lokales KI-Labor für Cybersecurity aufbauen",
+      "link": "https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html",
+      "summary": "Ein lokales KI-Labor für Cybersecurity braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. ( Golem Karrierewelt , Server-Applikationen )",
+      "source": "golem",
+      "pubDate": "2026-12-10T06:15:01+00:00"
+    },
+    {
+      "title": "Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen US-Dollar",
+      "link": "https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html",
+      "summary": "Der Nvidia-Chef Jensen Huang kann auch ohne Boni-Zahlungen im Luxus leben: Sein Vermögen wird auf 111 Milliarden US-Dollar geschätzt. ( Nvidia , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-10T06:09:01+00:00"
+    },
+    {
+      "title": "Intelligente Switches: HPE CX 7300 mit eingebauter KI",
+      "link": "https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Das integrierte Small Language Model soll Fehleranalysen und Anomalieerkennung bereits am Eintrittspunkt ins Netzwerk bereitstellen.",
+      "source": "heise",
+      "pubDate": "2026-12-10T06:00:00+00:00"
+    },
+    {
+      "title": "Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms",
+      "link": "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Nvidia-Ermittlungen & -Klagen + Mikrofilm-Wiederanlauf bei Kodak + „Dune 3“ als Roman-Neuerzählung + „Gemini for Business“ ist KI-offen + KI als Planeten-Sucher",
+      "source": "heise",
+      "pubDate": "2026-12-10T05:15:00+00:00"
+    },
     {
       "title": "Dune - Part Three: Beim Finale ist der Wurm drin",
       "link": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
@@ -251,39 +279,11 @@
       "pubDate": "2026-12-09T17:00:02+00:00"
     },
     {
-      "title": "Datenschutzvorfall bei Parteitag der Grünen",
-      "link": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.",
-      "source": "heise",
-      "pubDate": "2026-12-09T16:55:00+00:00"
-    },
-    {
-      "title": "DLR lässt Tragschrauber automatisch landen",
-      "link": "https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Das DLR hat einen unbemannten Tragschrauber vollautomatisch landen lassen. Auf Basis des Prototyps will das DLR einen vielseitigen Tragschrauber entwickeln.",
-      "source": "heise",
-      "pubDate": "2026-12-09T16:43:00+00:00"
-    },
-    {
       "title": "Anzeige: Samsung Galaxy Book 6 mit 14'' reduziert bei Amazon",
       "link": "https://www.golem.de/news/anzeige-samsung-galaxy-book-6-mit-14-reduziert-bei-amazon-2612-216191.html",
       "summary": "Das Samsung Galaxy Book mit 14''-IPS-Display, Intel-Core-5-Prozessor und Galaxy AI gibt es zum Aktionspreis bei Amazon! ( Samsung Galaxy , Notebook )",
       "source": "golem",
       "pubDate": "2026-12-09T16:35:02+00:00"
-    },
-    {
-      "title": "Tetris-Effekt: Wenn der Nachbar zur Nebenmission in GTA 6 wird",
-      "link": "https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html",
-      "summary": "GTA 6 beeinflusst bei manchen Spielern offenbar die Wahrnehmung des Alltags. Das Phänomen hat mitunter erfreuliche Folgen. ( GTA 6 , Rockstar )",
-      "source": "golem",
-      "pubDate": "2026-12-09T15:39:01+00:00"
-    },
-    {
-      "title": "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
-      "link": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
-      "summary": "Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. ( DSGVO , Soziales Netz )",
-      "source": "golem",
-      "pubDate": "2026-12-09T15:27:02+00:00"
     }
   ]
 }
