@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-14T09:07:51.134299+00:00",
+  "updatedAt": "2026-12-14T10:12:31.323836+00:00",
   "wirtschaft": [
+    {
+      "title": "Vermehrte Angriffe auf Tanker: Energielieferungen durch Straße von Hormus gehen erneut zurück",
+      "link": "https://www.n-tv.de/wirtschaft/Energielieferungen-durch-Strasse-von-Hormus-gehen-erneut-zurueck-id31642910.html",
+      "summary": "Seit Anfang Dezember sind in der Straße von Hormus laut britischer Schifffahrtsbehörde vier Tanker angegriffen worden, auch nahe der Küsten des Omans werden Schiffe attackiert. Das wirkt sich auf Ener…",
+      "source": "n-tv",
+      "pubDate": "2026-12-14T10:07:59+00:00"
+    },
     {
       "title": "Gibt es in Europa bislang nicht: Telekom schaltet KI-Assistenten ins Handynetz",
       "link": "https://www.n-tv.de/wirtschaft/Telekom-schaltet-KI-Assistenten-ins-Handynetz-id31642383.html",
@@ -38,6 +45,13 @@
     }
   ],
   "politik": [
+    {
+      "title": "Millionenstadt im Visier: Weitet Russland seine Menschensafari in der Ukraine aus?",
+      "link": "https://www.n-tv.de/politik/Weitet-Russland-seine-Menschensafari-in-der-Ukraine-aus-id31642506.html",
+      "summary": "Seit Jahren terrorisiert Russland die Einwohner Chersons. Nun sollen russische Soldaten auch die zweitgrößte Stadt der Ukraine verstärkt mit First-Person-View-Drohnen angreifen. Diese ermöglichen eine…",
+      "source": "n-tv",
+      "pubDate": "2026-12-14T09:31:40+00:00"
+    },
     {
       "title": "\"Robuste\" Verteidigung: Burnham: Russland steckt hinter großem Cyberangriff auf Energiesektor",
       "link": "https://www.n-tv.de/politik/Burnham-Russland-steckt-hinter-grossem-Cyberangriff-auf-Energiesektor-id31642742.html",
@@ -100,16 +114,72 @@
       "summary": "\"Moraltheater\" statt Rückgrat: Schwarz-Rot gibt nach der Siegmund-Wahl ein jämmerliches Bild ab, sagt Steinbrück bei \"Caren Miosga\". Statt der AfD will er einzelne Politiker \"verboten\" sehen - allen v…",
       "source": "n-tv",
       "pubDate": "2026-12-14T00:25:09+00:00"
-    },
-    {
-      "title": "Treffen in Florida geplant: Israels neuer Regierungschef reist in wenigen Tagen zu Trump",
-      "link": "https://www.n-tv.de/politik/Israels-neuer-Regierungschef-reist-in-wenigen-Tagen-zu-Trump-id31641832.html",
-      "summary": "Israels neuer Ministerpräsident Eisenkot sucht früh den direkten Kontakt zur US-Regierung. Medienberichten zufolge besucht er bald Trumps Anwesen Mar-a-Lago. Der US-Präsident hatte den Ex-Generalstabs…",
-      "source": "n-tv",
-      "pubDate": "2026-12-13T22:30:38+00:00"
     }
   ],
   "it": [
+    {
+      "title": "Smartwatch: Apple will die Apple Watch grundlegend verändern",
+      "link": "https://www.golem.de/news/smartwatch-apple-will-die-apple-watch-grundlegend-veraendern-2612-216336.html",
+      "summary": "Alle Modellreihen der Apple Watch könnten 2027 ein neues Design erhalten. Bei WatchOS soll der Schwerpunkt stärker auf Fitness liegen. ( Apple Watch , Apple )",
+      "source": "golem",
+      "pubDate": "2026-12-14T10:07:01+00:00"
+    },
+    {
+      "title": "KDE Linux und Gnome OS: Desktop-Projekte werden zur Ubuntu-Konkurrenz",
+      "link": "https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html",
+      "summary": "Beide Linux-Projekte setzen auf unveränderliche Systemabbilder und Flatpak, haben aber noch einen weiten Weg vor sich. ( Linux-Distribution , Ubuntu )",
+      "source": "golem",
+      "pubDate": "2026-12-14T09:48:01+00:00"
+    },
+    {
+      "title": "Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel",
+      "link": "https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html",
+      "summary": "Gebrochen ist die Verschlüsselung für HDMI nicht. Mit einem FPGA lässt sie sich aber entschlüsseln, Gegenmaßnahmen sind schwierig. ( Reverse Engineering , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-14T09:35:02+00:00"
+    },
+    {
+      "title": "Biofouling-resistenter Biosensor erkennt Vogelgrippeviren in fünf Minuten",
+      "link": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Vogelgrippe verursacht in Geflügelfarmen hohe Verluste. Ein neuer Biosensor soll Influenza-A-Viren binnen fünf Minuten erkennen – trotz Staub und Schmutz.",
+      "source": "heise",
+      "pubDate": "2026-12-14T09:33:00+00:00"
+    },
+    {
+      "title": "heise+ | Schilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
+      "link": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "summary": "Nach einer NSA-Warnung sortieren Browser, CAs und Softwareprojekte 256-Bit-Kurven aus. Wir zeigen, wie Sie Nginx, Caddy, Traefik und OpenSSH absichern.",
+      "source": "heise",
+      "pubDate": "2026-12-14T09:30:00+00:00"
+    },
+    {
+      "title": "Anzeige: Fire TV Stick 4K Plus mit Xbox Gamepass unter 40 Euro bei Amazon",
+      "link": "https://www.golem.de/news/anzeige-fire-tv-stick-4k-plus-mit-xbox-gamepass-unter-40-euro-bei-amazon-2612-216333.html",
+      "summary": "Der Fire TV Stick 4K Plus streamt in 4K mit Dolby Vision, funkt per Wi-Fi 6 und erlaubt, anders als das neue 4K&#8209;Modell, eigene Apps. ( Technik/Hardware , Streaming )",
+      "source": "golem",
+      "pubDate": "2026-12-14T09:22:01+00:00"
+    },
+    {
+      "title": "Kommentar: Agentensturm auf Europa",
+      "link": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Meta, OpenAI und Mistral bringen ihre KI-Agenten nach Europa. Lieber noch nicht abhängig machen, meint Kornelius Kindermann",
+      "source": "heise",
+      "pubDate": "2026-12-14T09:20:00+00:00"
+    },
+    {
+      "title": "EVE Online: Unbekannte greifen mit internem Token Kontodaten ab",
+      "link": "https://www.heise.de/news/EVE-Online-Unbekannte-greifen-mit-internem-Token-Kontodaten-ab-11559257.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Über ein internes Zugangstoken haben Unbekannte Kontodaten von „EVE Online“ und „EVE Vanguard“ abgegriffen. Wie viele Spieler betroffen sind, bleibt unklar.",
+      "source": "heise",
+      "pubDate": "2026-12-14T09:13:00+00:00"
+    },
+    {
+      "title": "Familienkinobesuch: Zwölfjährige sollen mit ihren Eltern auch in FSK-16-Filme dürfen",
+      "link": "https://www.golem.de/news/familienkinobesuch-zwoelfjaehrige-sollen-mit-ihren-eltern-auch-in-fsk-16-filme-duerfen-2612-216332.html",
+      "summary": "Was beim Streaming selbstverständlich ist, geht im Kino bislang nur eingeschränkt. Das Familienministerium plant eine Reform. ( Filme & Serien , Audio/Video )",
+      "source": "golem",
+      "pubDate": "2026-12-14T09:12:02+00:00"
+    },
     {
       "title": "Anzeige: Logitech MX Master 3S für unter 80 Euro bei Amazon",
       "link": "https://www.golem.de/news/anzeige-logitech-mx-master-3s-fuer-unter-80-euro-bei-amazon-2612-216331.html",
@@ -125,16 +195,16 @@
       "pubDate": "2026-12-14T09:00:00+00:00"
     },
     {
-      "title": "Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
-      "link": "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Zum Start von „GTA 6“ gab es in Berlin mehr Krankschreibungen bei jungen Männern. Die AOK warnt vor einem Generalverdacht gegen Beschäftigte.",
+      "title": "In eigener Sache: 24-stündiger Captcha-Test gegen die Flut der Bot-Zugriffe",
+      "link": "https://www.heise.de/hintergrund/In-eigener-Sache-24-stuendiger-Captcha-Test-gegen-die-Flut-der-Bot-Zugriffe-11557359.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Auch heise online leidet unter der stetig wachsenden Flut automatischer Zugriffe auf die Inhalte. Deshalb testen wir für 24 Stunden ein neues Captcha.",
       "source": "heise",
       "pubDate": "2026-12-14T08:50:00+00:00"
     },
     {
-      "title": "In eigener Sache: 24-stündiger Captcha-Test gegen die Flut der Bot-Zugriffe",
-      "link": "https://www.heise.de/hintergrund/In-eigener-Sache-24-stuendiger-Captcha-Test-gegen-die-Flut-der-Bot-Zugriffe-11557359.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Auch heise online leidet unter der stetig wachsenden Flut automatischer Zugriffe auf die Inhalte. Deshalb testen wir für 24 Stunden ein neues Captcha.",
+      "title": "Krank zum Spielstart? AOK wertet Krankschreibungen zu „GTA 6“ aus",
+      "link": "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Zum Start von „GTA 6“ gab es in Berlin mehr Krankschreibungen bei jungen Männern. Die AOK warnt vor einem Generalverdacht gegen Beschäftigte.",
       "source": "heise",
       "pubDate": "2026-12-14T08:50:00+00:00"
     },
@@ -160,32 +230,11 @@
       "pubDate": "2026-12-14T08:39:00+00:00"
     },
     {
-      "title": "Bayern kippt Preisdeckel: Parken wird für Autofahrer teurer",
-      "link": "https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Über Jahrzehnte waren die Parkgebühren in Bayern gedeckelt. Ab 2027 ändert sich das. Parken dürfte damit vielerorts deutlich teurer werden.",
-      "source": "heise",
-      "pubDate": "2026-12-14T08:36:00+00:00"
-    },
-    {
       "title": "State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken",
       "link": "https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html",
       "summary": "Fast alle Webprofis lassen KI im CMS mitarbeiten. Selbst veröffentlichen darf sie aber kaum. ( CMS , Studien )",
       "source": "golem",
       "pubDate": "2026-12-14T08:28:02+00:00"
-    },
-    {
-      "title": "US-Verteidigungsgesetz könnte Cloud-Scans erzwingen",
-      "link": "https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Ein Gesetz, das allein nie durch den Kongress kam, steckt auf Seite 3647 des US-Verteidigungsgesetzes. Es könnte Cloud-Anbieter zwingen, Inhalte zu scannen.",
-      "source": "heise",
-      "pubDate": "2026-12-14T08:07:00+00:00"
-    },
-    {
-      "title": "heise+ | Defekte Wallbox: Wie Sie einen go-eCharger reparieren",
-      "link": "https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "summary": "Das Bindeglied zwischen Stromnetz und E-Auto ist die Wallbox. Was genau in einer Wallbox steckt, haben wir anhand eines defekten go-eChargers herausgefunden.",
-      "source": "heise",
-      "pubDate": "2026-12-14T08:00:00+00:00"
     },
     {
       "title": "Azure: Fehlerhafter Agent legt Microsofts Cloudspeicher lahm",
@@ -195,18 +244,11 @@
       "pubDate": "2026-12-14T07:39:01+00:00"
     },
     {
-      "title": "Von 1.000 bis 5.000 Euro: Lohnt sich der Bau eines PCs zu Weihnachten 2026?",
+      "title": "Von 1.000 bis 5.000 Euro: Der PC zu Weihnachten wird teuer",
       "link": "https://www.golem.de/news/von-1-000-bis-5-000-euro-lohnt-sich-der-bau-eines-pcs-zu-weihnachten-2026-2612-216284.html",
       "summary": "RAM, GPUs und SSDs werden teurer, CPUs dafür günstiger. Wir zeigen vier Konfigurationen und wie sich beim PC-Bau noch sparen lässt. Von Oliver Nickel ( PC , Prozessor )",
       "source": "golem",
       "pubDate": "2026-12-14T07:27:01+00:00"
-    },
-    {
-      "title": "Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
-      "link": "https://www.heise.de/news/Zahlreiche-Stoerungen-bei-Instagram-und-Whatsapp-gemeldet-11559027.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten.",
-      "source": "heise",
-      "pubDate": "2026-12-14T07:13:00+00:00"
     },
     {
       "title": "Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live - auch auf alten Handys",
@@ -214,41 +256,6 @@
       "summary": "Die KI der Deutschen Telekom funktioniert sogar bei Anrufen ins Festnetz. Allerdings profitieren nicht alle, die das Telekom-Netz nutzen. ( Telekom , Smartphone )",
       "source": "golem",
       "pubDate": "2026-12-14T07:00:02+00:00"
-    },
-    {
-      "title": "Anzeige: KI-Governance im Unternehmen aufbauen",
-      "link": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html",
-      "summary": "Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. ( Golem Karrierewelt , KI )",
-      "source": "golem",
-      "pubDate": "2026-12-14T06:15:02+00:00"
-    },
-    {
-      "title": "LCRT: Nasa stellt Pläne für Radioteleskop auf dem Mond vor",
-      "link": "https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html",
-      "summary": "Ein Radioteleskop auf dem Mond soll Beobachtungen machen, die auf der Erde unmöglich sind. Ein Nasa-Forschungsteam hat eine Machbarkeitsstudie erstellt. ( Innovation & Forschung , Nasa )",
-      "source": "golem",
-      "pubDate": "2026-12-13T13:10:02+00:00"
-    },
-    {
-      "title": "Anzeige: Beliebtes Akku-Multifunktionswerkzeug zum Amazon-Bestpreis",
-      "link": "https://www.golem.de/news/anzeige-beliebtes-akku-multifunktionswerkzeug-zum-amazon-bestpreis-2612-216292.html",
-      "summary": "Genau das Richtige für Bastler und Tüftler: Das beliebte Akku-Multifunktionswerkzeug für Präzisionsarbeiten gibt es zum Jahresbestpreis kurzzeitig herabgesetzt bei Amazon. ( Amazon , Technik/Hardware …",
-      "source": "golem",
-      "pubDate": "2026-12-13T12:40:02+00:00"
-    },
-    {
-      "title": "IPO: OpenAI könnte Anfang 2027 an die Börse gehen",
-      "link": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html",
-      "summary": "Nach Zögern versucht OpenAI wohl, so schnell wie möglich auch an die Börse zu kommen. Anlass könnte der Erfolg von Anthropic sein. ( OpenAI , Börse )",
-      "source": "golem",
-      "pubDate": "2026-12-13T12:35:02+00:00"
-    },
-    {
-      "title": "Huawei-VP: China plant für 2027 KI-Modelle mit zehn Billionen Parametern",
-      "link": "https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html",
-      "summary": "Auch ohne Nvidia-Hardware sollen chinesische KI-Entwickler den Anschluss zu den USA halten - mit Servern von Huawei. ( KI , Nvidia )",
-      "source": "golem",
-      "pubDate": "2026-12-13T11:47:01+00:00"
     }
   ]
 }
