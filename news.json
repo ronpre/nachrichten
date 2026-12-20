@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:08:05.000145+00:00",
+  "updatedAt": "2026-12-20T11:05:16.520235+00:00",
   "wirtschaft": [
     {
       "title": "Standort Deutschland in Gefahr: Trumpf-Chefin kritisiert Bundesregierung scharf",
@@ -52,6 +52,13 @@
     }
   ],
   "politik": [
+    {
+      "title": "\"Operation Fegefeuer\": Ungarn rechnet rigoros mit dem System Orbán ab",
+      "link": "https://www.n-tv.de/politik/Ungarn-rechnet-rigoros-mit-dem-System-Orban-ab-id31659705.html",
+      "summary": "Seit Mai ist in Ungarn die Regierung Magyar im Amt. Jetzt wird mit Wucht gegen den Orbán-Filz ermittelt. Droht nun eine Rachejustiz oder kommt endlich Gerechtigkeit?",
+      "source": "n-tv",
+      "pubDate": "2026-12-20T10:30:59+00:00"
+    },
     {
       "title": "Reaktion auf Ausschreitungen: Eisenkot ermahnt israelische Opposition nach Gewalt zur Verantwortung",
       "link": "https://www.n-tv.de/politik/Eisenkot-ermahnt-israelische-Opposition-nach-Gewalt-zur-Verantwortung-id31665032.html",
@@ -114,16 +121,30 @@
       "summary": "",
       "source": "n-tv",
       "pubDate": "2026-12-19T21:00:00+00:00"
-    },
-    {
-      "title": "\"Neue Zeitrechnung begonnen\": Freie Wähler wählen nach Aiwangers Tod erstmals Doppelspitze",
-      "link": "https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html",
-      "summary": "Sechs Wochen nach dem Tod von Hubert Aiwanger stellen sich Bayerns Freie Wähler neu auf. Landrätin Sonja Rahm und Bayerns Digitalminister Fabian Mehring erhalten jeweils rund 92 Prozent der Stimmen. M…",
-      "source": "n-tv",
-      "pubDate": "2026-12-19T19:57:11+00:00"
     }
   ],
   "it": [
+    {
+      "title": "KI-Sicherheit: Anthropic bremst Claude aus",
+      "link": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+      "summary": "Aus Sorge vor dem Entstehen neuer, mächtiger KI von Dritten sperrt Anthropic Claude für Teile der KI-Forschung aus. ( Anthropic , Google )",
+      "source": "golem",
+      "pubDate": "2026-12-20T11:04:01+00:00"
+    },
+    {
+      "title": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
+      "link": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Abschied von einem Techniktreffpunkt: Der Raspberry Pi Store in Cambridge schließt. Pop-up-Stores sollen die Community weiterhin unterstützen.",
+      "source": "heise",
+      "pubDate": "2026-12-20T10:20:00+00:00"
+    },
+    {
+      "title": "Kernspaltung: Fünfter Atomreaktor erreicht 2026 Kritikalität",
+      "link": "https://www.golem.de/news/kernspaltung-fuenfter-atomreaktor-erreicht-2026-kritikalitaet-2612-216578.html",
+      "summary": "Ein Startup hat einen gasgekühlten Reaktor getestet. Es hat bereits Lieferverträge mit der US-Armee geschlossen. ( Atomkraft , Rechenzentrum )",
+      "source": "golem",
+      "pubDate": "2026-12-20T10:16:01+00:00"
+    },
     {
       "title": "Anzeige: Balkonkraftwerk mit bifazialen Modulen für Golem-Leser nur 289 Euro bei Kleines Kraftwerk",
       "link": "https://www.golem.de/news/anzeige-balkonkraftwerk-mit-bifazialen-modulen-fuer-golem-leser-nur-289-euro-bei-kleines-kraftwerk-2612-216553.html",
@@ -223,13 +244,6 @@
       "pubDate": "2026-12-19T16:39:00+00:00"
     },
     {
-      "title": "Bluetti Elite 400 im Test: Leise Powerstation mit 2600 Watt und 3,84 kWh",
-      "link": "https://www.heise.de/bestenlisten/testbericht/bluetti-elite-400-im-test-leise-powerstation-mit-2600-watt-und-384-kwh/wh2f2xz?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Räder und Teleskopgriff machen die 40-kg-Powerstation auf ebenem Untergrund beweglich. Im Test: USV, Effizienz und App in der Praxis.",
-      "source": "heise",
-      "pubDate": "2026-12-19T15:00:00+00:00"
-    },
-    {
       "title": "Helium: Google ersetzt Hydrogen nach einem Monat",
       "link": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html",
       "summary": "Google stellt das Modell Gemini Helium vor. Es soll schneller und günstiger arbeiten und deutlich weniger Token verbrauchen. ( Gemini , Google )",
@@ -249,20 +263,6 @@
       "summary": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. ( Luftfahrt , KI )",
       "source": "golem",
       "pubDate": "2026-12-19T12:17:01+00:00"
-    },
-    {
-      "title": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
-      "link": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
-      "summary": "ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. ( ChatGPT , KI )",
-      "source": "golem",
-      "pubDate": "2026-12-19T11:34:02+00:00"
-    },
-    {
-      "title": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
-      "link": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
-      "summary": "Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. ( Streik , KI )",
-      "source": "golem",
-      "pubDate": "2026-12-19T10:47:02+00:00"
     }
   ]
 }
