@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-31T10:09:47.493273+00:00",
+  "updatedAt": "2026-12-31T11:05:41.989026+00:00",
   "wirtschaft": [
+    {
+      "title": "Trump gibt grünes Licht: USA verbieten Import chinesischer Autos",
+      "link": "https://www.n-tv.de/wirtschaft/USA-verbieten-Import-chinesischer-Autos-id31691712.html",
+      "summary": "Die Einfuhr, Herstellung und der Verkauf von Autos mit China-Bezug sind in den USA nun mindestens 15 Jahre lang verboten. Peking bezeichnet das neue Gesetz als \"Waffe\" und will seine Interessen \"entsc…",
+      "source": "n-tv",
+      "pubDate": "2026-12-31T10:53:51+00:00"
+    },
+    {
+      "title": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
+      "link": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
+      "summary": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen. Für den US-Präsidenten sind die Abgabe…",
+      "source": "n-tv",
+      "pubDate": "2026-12-31T10:52:01+00:00"
+    },
     {
       "title": "\"Verunreinigte Daten\": Musk kappt offenbar kurzzeitig Zugang zu Anthropic-KI bei SpaceX",
       "link": "https://www.n-tv.de/wirtschaft/Musk-kappt-offenbar-kurzzeitig-Zugang-zu-Anthropic-KI-bei-SpaceX-id31691535.html",
@@ -56,20 +70,6 @@
       "summary": "Im neuen Jahr dürfen EU-Staaten kein russisches Flüssigerdgas mehr importieren. Neue Absatzmärkte sind Moskau zufolge bereits gefunden. Eine Umweltorganisation meldet jedoch Probleme beim Beladen und …",
       "source": "n-tv",
       "pubDate": "2026-12-30T17:47:24+00:00"
-    },
-    {
-      "title": "D-Mark vor 25 Jahren abgeschafft: Ökonom Sinn: \"Der Euro war kein Erfolgsmodell\"",
-      "link": "https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
-      "summary": "Als vor 25 Jahren das Euro-Bargeld eingeführt wurde, sah der damalige Ifo-Präsident Hans-Werner Sinn darin einen Schritt zur Einigung Europas. Inzwischen fällt sein Urteil deutlich kritischer aus. Der…",
-      "source": "n-tv",
-      "pubDate": "2026-12-30T14:47:27+00:00"
-    },
-    {
-      "title": "Werke dicht, Gewinne schmal: So schlimm war 2026 für die deutsche Autoindustrie",
-      "link": "https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
-      "summary": "Deutsche Autobauer melden 2026 teils historische Gewinneinbrüche, drohen ihren Beschäftigten mit Stellenabbau und Werksschließungen. Bei Mercedes fällt die 35-Stunden-Woche, bei VW blickt die IG Metal…",
-      "source": "n-tv",
-      "pubDate": "2026-12-30T11:49:02+00:00"
     }
   ],
   "politik": [
@@ -145,6 +145,34 @@
     }
   ],
   "it": [
+    {
+      "title": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
+      "link": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
+      "summary": "SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle. Eine Analyse von Frank Wunderlich-Pfeiffer ( Starship , Rechenz…",
+      "source": "golem",
+      "pubDate": "2026-12-31T11:00:02+00:00"
+    },
+    {
+      "title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
+      "link": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
+      "summary": "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. ( Anthropic , KI )",
+      "source": "golem",
+      "pubDate": "2026-12-31T10:09:01+00:00"
+    },
+    {
+      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+      "link": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
+      "source": "heise",
+      "pubDate": "2026-12-31T10:09:00+00:00"
+    },
+    {
+      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+      "link": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
+      "source": "heise",
+      "pubDate": "2026-12-31T10:07:00+00:00"
+    },
     {
       "title": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
       "link": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
@@ -251,39 +279,11 @@
       "pubDate": "2026-12-30T16:28:00+00:00"
     },
     {
-      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
-      "link": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
-      "source": "heise",
-      "pubDate": "2026-12-30T15:30:00+00:00"
-    },
-    {
       "title": "Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt",
       "link": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
       "summary": "Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. ( 40C3 , CCC )",
       "source": "golem",
       "pubDate": "2026-12-30T15:23:01+00:00"
-    },
-    {
-      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
-      "link": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
-      "source": "heise",
-      "pubDate": "2026-12-30T15:18:00+00:00"
-    },
-    {
-      "title": "Lunarlink: SpaceX plant 605 Satelliten für den Mond",
-      "link": "https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html",
-      "summary": "SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne. ( SpaceX , FCC )",
-      "source": "golem",
-      "pubDate": "2026-12-30T15:01:02+00:00"
-    },
-    {
-      "title": "Hacker: Wie Katzenbilder beim Schutz der Privatsphäre helfen",
-      "link": "https://www.golem.de/news/hacker-wie-katzenbilder-beim-schutz-der-privatsphaere-helfen-2612-216843.html",
-      "summary": "Wer verschlüsselte Messenger für belanglose Alltagsgespräche nutzt, hilft damit auch politisch Verfolgten. Ein US-Bürgerrechtler erklärt, warum. ( 40C3 , Datenschutz )",
-      "source": "golem",
-      "pubDate": "2026-12-30T14:39:01+00:00"
     }
   ]
 }
