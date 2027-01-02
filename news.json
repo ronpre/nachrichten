@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:08:15.902655+00:00",
+  "updatedAt": "2027-01-02T11:04:58.691757+00:00",
   "wirtschaft": [
     {
       "title": "Straße von Hormus wieder dicht?: Ölpreis schießt nach Angriffen auf Iran in die Höhe",
@@ -52,6 +52,13 @@
     }
   ],
   "politik": [
+    {
+      "title": "Aufnahmen zeigen große Schäden: Russland verlegt Verkehr: Autos rollen über Eisenbahnteil der Krim-Brücke",
+      "link": "https://www.n-tv.de/politik/Autos-rollen-ueber-die-Krim-Zugbruecke-id31694906.html",
+      "summary": "Russland hat den direkten Autoverkehr aus der russischen Region Krasnodar auf die besetzte ukrainische Halbinsel Krim mittels einer Behelfslösung teilweise wiederhergestellt. Möglich wird dies durch d…",
+      "source": "n-tv",
+      "pubDate": "2027-01-02T10:25:22+00:00"
+    },
     {
       "title": "Trump ausspioniert?: US-Geheimdienste werfen Iran Mordpläne und Waffenbau vor",
       "link": "https://www.n-tv.de/politik/US-Geheimdienste-werfen-Iran-Mordplaene-und-Waffenbau-vor-id31694836.html",
@@ -114,16 +121,30 @@
       "summary": "Die USA und Israel töten einen Berater Chameneis. Auch das geistliche Oberhaupt des Iran könnte nicht mehr am Leben sein. Doch bislang gibt es dafür keine Bestätigung.",
       "source": "n-tv",
       "pubDate": "2027-01-02T03:51:19+00:00"
-    },
-    {
-      "title": "Strengeres Kinderehen-Vorgehen: CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen",
-      "link": "https://www.n-tv.de/politik/CSU-Landesgruppe-fordert-Kopftuchverbot-an-deutschen-Schulen-id31694520.html",
-      "summary": "Das Kopftuch islamischer Schulmädchen beschäftigt bayerische Politiker. Die CSU-Landesgruppe unternimmt einen Anlauf, es zu verbieten. Können sich die Unions-Abgeordneten darauf einigen?",
-      "source": "n-tv",
-      "pubDate": "2027-01-02T03:12:57+00:00"
     }
   ],
   "it": [
+    {
+      "title": "Anthropic: Claude gibt Infos jahrelang an Sift weiter",
+      "link": "https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html",
+      "summary": "2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. ( Anthropic , KI )",
+      "source": "golem",
+      "pubDate": "2027-01-02T10:59:01+00:00"
+    },
+    {
+      "title": "Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel",
+      "link": "https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html",
+      "summary": "Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. ( Mainboard , Prozessor )",
+      "source": "golem",
+      "pubDate": "2027-01-02T10:25:02+00:00"
+    },
+    {
+      "title": "D-You-Wallet der Bundesregierung offiziell gestartet",
+      "link": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "summary": "Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.",
+      "source": "heise",
+      "pubDate": "2027-01-02T10:22:00+00:00"
+    },
     {
       "title": "Kernel-Patch für AMD Zen 1 bis Zen 4: Linux beschleunigt Speicherfreigabe auf AMD-CPUs",
       "link": "https://www.golem.de/news/kernel-patch-fuer-amd-zen-1-bis-zen-4-linux-beschleunigt-speicherfreigabe-auf-amd-cpus-2701-216867.html",
@@ -235,13 +256,6 @@
       "summary": "Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. ( NSA , Datenschutz )",
       "source": "golem",
       "pubDate": "2027-01-01T11:23:01+00:00"
-    },
-    {
-      "title": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
-      "link": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
-      "summary": "Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren großen Rätseln der Wissenschaft. ( OpenAI , KI )",
-      "source": "golem",
-      "pubDate": "2027-01-01T10:50:02+00:00"
     }
   ]
 }
